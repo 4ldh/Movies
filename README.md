@@ -2,4 +2,4 @@
 
 https://movies.codes/home/
 
-animex.one
+https://animex.one
