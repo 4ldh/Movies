@@ -1,3 +1,5 @@
 # Movies
 
-soon
+https://movies.codes/home/
+
+animex.one
